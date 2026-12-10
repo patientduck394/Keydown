@@ -1,3 +1,5 @@
+This license applies to any third-party MIT-licensed content this project uses. The main project is not licensed under this license. See the LICENSE file for the license of the project.
+
 MIT License
 
 Copyright (c) 2026 patientduck394
